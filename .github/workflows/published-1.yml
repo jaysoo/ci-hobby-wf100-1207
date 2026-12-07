@@ -1,0 +1,9 @@
+name: published-1
+on:
+  release:
+    types: [published]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo published
